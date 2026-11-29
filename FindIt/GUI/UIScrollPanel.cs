@@ -783,8 +783,10 @@ namespace FindIt.GUI
                     case SteamHelper.ModderPackBitMask.Pack25: return "Emerging Downtown Content Creator Pack by Smilies";
                     case SteamHelper.ModderPackBitMask.Pack26: return "Shops of Shibuya Content Creator Pack by Stop it D";
                     case SteamHelper.ModderPackBitMask.Pack27: return "Map Pack 4 Content Creator Pack by Uncle Ron";
-                    case SteamHelper.ModderPackBitMask.Pack28: return "Iconic Brutalism Content Creator Pack by Brum";
-                    case SteamHelper.ModderPackBitMask.Pack29: return "Renewed History Content Creator Pack by Cristolisto";
+                    case SteamHelper.ModderPackBitMask.Pack28: return "Iconic Brutalism Content Creator Pack by Cristolisto";
+                    case SteamHelper.ModderPackBitMask.Pack29: return "Renewed History Content Creator Pack by Brum";
+                    case SteamHelper.ModderPackBitMask.Pack30: return "Holiday Getaways Content Creator Pack by Tomas13TO";
+                    case SteamHelper.ModderPackBitMask.Pack31: return "Mansions & Manors Content Creator Pack by Feindbold";
                     case SteamHelper.ModderPackBitMask.None: return "";
                     default: return "Unknown Modder Pack";
                 }
@@ -817,7 +819,7 @@ namespace FindIt.GUI
                     case SteamHelper.ExpansionBitMask.Football: return "MDIcon";
                     case SteamHelper.ExpansionBitMask.Football2345: return "StadiumsDLCIcon";
                     case SteamHelper.ExpansionBitMask.MusicFestival: return "ConcertsIcon";
-                    case SteamHelper.ExpansionBitMask.RacesAndParades: return "RaceDayIcon";
+                    case SteamHelper.ExpansionBitMask.RacesAndParades: return "RacesAndParadesIcon";
                     case SteamHelper.ExpansionBitMask.None: return "";
                     default: return "ToolbarIconHelp";
                 }
@@ -854,6 +856,8 @@ namespace FindIt.GUI
                     case SteamHelper.ModderPackBitMask.Pack27: return "ModderPack27Icon";
                     case SteamHelper.ModderPackBitMask.Pack28: return "ModderPack28Icon";
                     case SteamHelper.ModderPackBitMask.Pack29: return "ModderPack29Icon";
+                    case SteamHelper.ModderPackBitMask.Pack30: return "ModderPack30Icon";
+                    case SteamHelper.ModderPackBitMask.Pack31: return "ModderPack31Icon";
                     case SteamHelper.ModderPackBitMask.None: return "";
                     default: return "ToolbarIconHelp";
                 }

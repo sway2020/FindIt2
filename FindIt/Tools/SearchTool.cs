@@ -895,6 +895,16 @@ namespace FindIt
                         if ((modderPack & SteamHelper.ModderPackBitMask.Pack29) == 0) return false;
                         break;
                     }
+                case UIFilterExtraPanel.DLCDropDownOptions.HolidayGetaways:
+                    {
+                        if ((modderPack & SteamHelper.ModderPackBitMask.Pack30) == 0) return false;
+                        break;
+                    }
+                case UIFilterExtraPanel.DLCDropDownOptions.MansionsNManors:
+                    {
+                        if ((modderPack & SteamHelper.ModderPackBitMask.Pack31) == 0) return false;
+                        break;
+                    }
                 default:
                     break;
             }

@@ -645,6 +645,8 @@ namespace FindIt
                 case SteamHelper.ModderPackBitMask.Pack27: author = "Uncle Ron"; break;
                 case SteamHelper.ModderPackBitMask.Pack28: author = "Cristolisto"; break;
                 case SteamHelper.ModderPackBitMask.Pack29: author = "Brum"; break;
+                case SteamHelper.ModderPackBitMask.Pack30: author = "Tomas13TO"; break;
+                case SteamHelper.ModderPackBitMask.Pack31: author = "Feindbold"; break;
                 default: return false;
             }
             return true;

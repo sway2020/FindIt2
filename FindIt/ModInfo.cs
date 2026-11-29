@@ -13,16 +13,16 @@ namespace FindIt
 {
     public class ModInfo : IUserMod
     {
-        public const string version = "2.9.8";
+        public const string version = "2.9.9";
         public const bool isBeta = true;
         public const bool debug = false;
-        public const double updateNoticeDate = 20260317;
+        public const double updateNoticeDate = 20261128;
         public const string updateNotice =
 
-        "- Update filters for new DLC and CCP:\n" +
-        "   Race Day DLC\n" +
-        "   Iconic Brutalism CCP by Cristolisto\n" +
-        "   Renewed History CCP by Brum\n";
+        "- Update filters for new CCP:\n" +
+        "   Holiday Getaways CCP by Tomas13TO\n" +
+        "   Mansions & Manors CCP by Feindbold\n" +
+        "- Fix Race Day DLC icon and swapped CCP creator names in tooltips\n";
 
         public string Name
         {
